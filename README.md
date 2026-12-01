@@ -27,6 +27,7 @@ Check out my favourite project:
 
 ### 📫 Find Me Online
 
+- 💻 Portfolio: [Visit](https://portafolio.novaasist.dev/)
 - 🐙 GitHub: [@EsquirolDev](https://github.com/EsquirolDev)
 
 ---
