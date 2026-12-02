@@ -39,7 +39,7 @@ I like turning ideas into useful tools: web apps, server dashboards and small au
 ### 📫 Contact
  
 - 🌐 Portfolio: **[portafolio.novaasist.dev](https://portafolio.novaasist.dev/)**
-- 💼 LinkedIn: [Sergi Coll Pastor](https://www.linkedin.com/in/TU-USUARIO/)
+- 💼 LinkedIn: [Sergi Coll Pastor](https://www.linkedin.com/in/sergi-coll-pastor-735458394/)
 ---
  
 *Always learning, always building.* 🚀
