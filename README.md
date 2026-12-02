@@ -17,7 +17,7 @@ I like turning ideas into useful tools: web apps, server dashboards and small au
 |---|---|---|
 | **[NovaHub](https://github.com/EsquirolDev/novahub)** | Control panel for my home server: start, stop and monitor bots, websites and containers from my phone. One Python file, no dependencies, no database. | Python · Podman · Docker Compose |
 | **[NovaTasks](https://github.com/EsquirolDev/NovaTasks)** | Anti-procrastination app with few, firm rules: one inbox sorted by an AI assistant, max 2 projects and 5 focus tasks, and a daily briefing on Discord. Self-hosted, only over Tailscale. | React · Vite · Tailwind · Fastify · SQLite · Claude |
-| **Dice Throw** | Browser dice game with custom pixel art: bet points on three dice, a triple six multiplies them by 5. | JavaScript · Vite · GitHub Pages |
+| **[Throw Dice](https://github.com/EsquirolDev/ThrowDice)** | Browser dice game with custom pixel art: bet points on three dice, a triple six multiplies them by 5. | JavaScript · Vite · GitHub Pages |
 | **Nova Design System** | Shared colors, type, spacing and states across my projects, light & dark themes, 4.5:1 text contrast. | CSS |
  
 ### 🧰 Technologies & Tools
