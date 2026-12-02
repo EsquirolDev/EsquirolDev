@@ -1,35 +1,45 @@
-# Hi there 👋 I'm Sergi (esquirolDev)
-
-💻 **Web Developer in progress from Mallorca, Spain**
-
-I love turning ideas into reality through code. I'm passionate about building useful tools, experimenting with new technologies, and exploring what's possible with software and AI.
-
+# Hi there 👋 I'm Sergi (EsquirolDev)
+ 
+💻 **Junior web developer from Mallorca, Spain** · 🔎 **Looking for an FP Dual internship (DAW) in Mallorca**
+ 
+I like turning ideas into useful tools: web apps, server dashboards and small automations. I run my own homelab, and most of my projects end up living on it.
+ 
 ### 🚀 About Me
-
-- 🌐 Currently studying **Web Application Development (DAW)**.
-- ⚛️ Working with **React**, **Python**, and **Bash**.
-- 🤖 Exploring **AI integration** and experimenting with models and tools like Claude.
-- 🏠 Passionate about **self-hosting**, Linux, and running my own services on my homelab.
-- 🛠️ I enjoy building personal projects, automating tasks, and learning by doing.
-
+ 
+- 🎓 1st year of **Web Application Development (DAW)** at Sant Josep Obrer, Mallorca
+- 🇭🇺 3-month **Erasmus+ at RentIT (Budapest)** building websites with **PHP / CodeIgniter 4**, working in English
+- 🏠 Self-hosting on Linux: rootless **Podman**, **Cloudflare Tunnel** (no open ports), a local LLM
+- 🤖 Exploring AI integration in my own apps and tools
+- 🌍 Catalan & Spanish (native) · English (B2)
+### ⭐ Featured Projects
+ 
+| Project | What it is | Stack |
+|---|---|---|
+| **[NovaHub](https://github.com/EsquirolDev/novahub)** | Control panel for my home server: start, stop and monitor bots, websites and containers from my phone. One Python file, no dependencies, no database. | Python · Podman · Docker Compose |
+| **Dice Throw** | Browser dice game with custom pixel art: bet points on three dice, a triple six multiplies them by 5. | JavaScript · Vite · GitHub Pages |
+| **Nova Design System** | Shared colors, type, spacing and states across my projects, light & dark themes, 4.5:1 text contrast. | CSS |
+ 
 ### 🧰 Technologies & Tools
-
-- **Frontend:** React, JavaScript, HTML, CSS
-- **Programming & Scripting:** Python, Bash
-- **AI:** Claude, AI-powered applications
-- **Infrastructure:** Linux, self-hosted services, homelab
-
-### 🌟 Featured Project
-
-Check out my favourite project:
-
-👉 **[NovaHub](https://github.com/EsquirolDev/novahub)**
-
-### 📫 Find Me Online
-
-- 💻 Portfolio: [Visit](https://portafolio.novaasist.dev/)
-- 🐙 GitHub: [@EsquirolDev](https://github.com/EsquirolDev)
-
+ 
+![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![CodeIgniter](https://img.shields.io/badge/CodeIgniter_4-EF4223?logo=codeigniter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Podman](https://img.shields.io/badge/Podman-892CA0?logo=podman&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker_Compose-2496ED?logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_Tunnel-F38020?logo=cloudflare&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+ 
+### 📫 Contact
+ 
+- 🌐 Portfolio: **[portafolio.novaasist.dev](https://portafolio.novaasist.dev/)**
+- 💼 LinkedIn: [Sergi Coll Pastor](https://www.linkedin.com/in/TU-USUARIO/)
 ---
-
+ 
 *Always learning, always building.* 🚀
