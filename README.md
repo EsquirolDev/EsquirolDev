@@ -1,6 +1,6 @@
 # Hi there 👋 I'm Sergi (esquirolDev)
 
-💻 **Web Developer in progress from Mallorca, Spain **
+💻 **Web Developer in progress from Mallorca, Spain**
 
 I love turning ideas into reality through code. I'm passionate about building useful tools, experimenting with new technologies, and exploring what's possible with software and AI.
 
